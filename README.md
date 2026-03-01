@@ -1,0 +1,1 @@
+全部位于 [Releases](https://github.com/ksdh2333/ks-storage/releases)
